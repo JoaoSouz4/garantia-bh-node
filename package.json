@@ -1,0 +1,30 @@
+{
+  "name": "garantia-node",
+  "version": "1.0.0",
+  "bin": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "build": "pkg . --targets node18-win-x64 --output server.exe",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "pkg": {
+    "scripts": "src/index.js",
+    "targets": [
+      "node18-win-x64"
+    ],
+    "assets": [
+      "src/assets/**/*"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "pdf-lib": "^1.17.1",
+    "pkg": "^5.8.1"
+  }
+}
